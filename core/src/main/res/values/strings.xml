@@ -93,6 +93,10 @@
     <string name="cancel_download_message">Are you sure you want to cancel the download?</string>
     <string name="delete_download">Delete download</string>
     <string name="delete_download_message">Are you sure you want to delete this download from you device?</string>
+    <string name="delete_watched_downloads">Delete watched downloads</string>
+    <string name="delete_watched_downloads_message">Delete %1$d watched download(s) from this device? This frees about %2$s. Your Jellyfin server is not affected.</string>
+    <string name="no_watched_downloads">No watched downloads to delete.</string>
+    <string name="watched_downloads_deleted">Deleted %1$d download(s), freed %2$s</string>
     <string name="stop_download">Stop download</string>
     <string name="privacy_policy_notice">By using Findroid you agree with the <a href='https://raw.githubusercontent.com/jarnedemeulemeester/findroid/main/PRIVACY'>Privacy Policy</a> which states that we do not collect any data</string>
     <string name="live_tv">Live TV</string>
